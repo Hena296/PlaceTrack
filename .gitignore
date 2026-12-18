@@ -1,0 +1,22 @@
+node_modules/
+dist/
+.env
+*.log
+
+backend/.env
+backend/private_uploads/
+backend/private_uploads/**
+frontend/node_modules/
+backend/node_modules/
+frontend/dist/
+
+# Legacy local uploads (if server was started from project root)
+/private_uploads/
+.env.*
+!.env.example
+backend/.env.*
+!backend/.env.example
+*.sql
+*.dump
+*.bak
+!frontend/.env.example
